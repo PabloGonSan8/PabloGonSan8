@@ -73,8 +73,8 @@ Apps that work together. **Daylace** is the hub: it pulls data from GastosApp, K
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#7](https://github.com/PabloGonSan8/pdfmusiccraft/issues/7) in [PabloGonSan8/pdfmusiccraft](https://github.com/PabloGonSan8/pdfmusiccraft)
-2. ❗ Opened issue [#7](https://github.com/PabloGonSan8/pdfmusiccraft/issues/7) in [PabloGonSan8/pdfmusiccraft](https://github.com/PabloGonSan8/pdfmusiccraft)
+1. 🚀 Published release [0.3.0](https://github.com/PabloGonSan8/rayo-terminal/releases/tag/v0.3.0) in [PabloGonSan8/rayo-terminal](https://github.com/PabloGonSan8/rayo-terminal)
+2. 🔒 Closed issue [#7](https://github.com/PabloGonSan8/rayo-terminal/issues/7) in [PabloGonSan8/rayo-terminal](https://github.com/PabloGonSan8/rayo-terminal)
 <!--END_SECTION:activity-->
 
 ---
