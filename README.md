@@ -73,8 +73,8 @@ Apps that work together. **Daylace** is the hub: it pulls data from GastosApp, K
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#84](https://github.com/midudev/bigibai/pull/84) in [midudev/bigibai](https://github.com/midudev/bigibai)
-2. ❌ Closed PR [#84](https://github.com/midudev/bigibai/pull/84) in [midudev/bigibai](https://github.com/midudev/bigibai)
+1. 🎉 Merged PR [#84](https://github.com/midudev/bigibai/pull/84) in [midudev/bigibai](https://github.com/midudev/bigibai)
+2. ℹ️ Labeled issue [#12](https://github.com/PabloGonSan8/windows-wireless-battery-monitor/issues/12) in [PabloGonSan8/windows-wireless-battery-monitor](https://github.com/PabloGonSan8/windows-wireless-battery-monitor)
 <!--END_SECTION:activity-->
 
 ---
