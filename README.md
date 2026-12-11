@@ -73,8 +73,8 @@ Apps that work together. **Daylace** is the hub: it pulls data from GastosApp, K
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Unassigned issue [#10](https://github.com/PabloGonSan8/rayo-terminal/issues/10) in [PabloGonSan8/rayo-terminal](https://github.com/PabloGonSan8/rayo-terminal)
-2. 🔓 Reopened issue [#10](https://github.com/PabloGonSan8/rayo-terminal/issues/10) in [PabloGonSan8/rayo-terminal](https://github.com/PabloGonSan8/rayo-terminal)
+1. 🎉 Merged PR [#1](https://github.com/PabloGonSan8/midulive/pull/1) in [PabloGonSan8/midulive](https://github.com/PabloGonSan8/midulive)
+2. 💪 Opened PR [#1](https://github.com/PabloGonSan8/midulive/pull/1) in [PabloGonSan8/midulive](https://github.com/PabloGonSan8/midulive)
 <!--END_SECTION:activity-->
 
 ---
