@@ -73,8 +73,8 @@ Apps that work together. **Daylace** is the hub: it pulls data from GastosApp, K
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Unassigned issue [#12](https://github.com/PabloGonSan8/windows-wireless-battery-monitor/issues/12) in [PabloGonSan8/windows-wireless-battery-monitor](https://github.com/PabloGonSan8/windows-wireless-battery-monitor)
-2. ℹ️ Assigned issue [#12](https://github.com/PabloGonSan8/windows-wireless-battery-monitor/issues/12) in [PabloGonSan8/windows-wireless-battery-monitor](https://github.com/PabloGonSan8/windows-wireless-battery-monitor)
+1. 🚀 Published release [1.2.1](https://github.com/PabloGonSan8/windows-wireless-battery-monitor/releases/tag/1.2.1) in [PabloGonSan8/windows-wireless-battery-monitor](https://github.com/PabloGonSan8/windows-wireless-battery-monitor)
+2. 🎉 Merged PR [#14](https://github.com/PabloGonSan8/windows-wireless-battery-monitor/pull/14) in [PabloGonSan8/windows-wireless-battery-monitor](https://github.com/PabloGonSan8/windows-wireless-battery-monitor)
 <!--END_SECTION:activity-->
 
 ---
